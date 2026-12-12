@@ -1,0 +1,8 @@
+{
+  "appId": "com.trafficsignalert.app",
+  "appName": "Traffic Sign Alert",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
